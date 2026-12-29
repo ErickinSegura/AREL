@@ -30,10 +30,7 @@ Rift reúne en un mismo lugar el tablero web de un equipo y un bot de Telegram. 
 - **Asistente con IA:** el bot responde preguntas con `/ai` y el servicio de IA transcribe notas de voz.
 - **Avatares:** cada persona arma su propio dinosaurio, con el que aparece en sus tareas.
 
-<img src=".github/readme/icono-dino-1.svg" alt="" width="48">
-<img src=".github/readme/icono-dino-2.svg" alt="" width="48">
-<img src=".github/readme/icono-dino-3.svg" alt="" width="48">
-<img src=".github/readme/icono-dino-4.svg" alt="" width="48">
+<img src=".github/readme/dinos.svg" alt="Cuatro avatares de dinosaurio" width="240">
 
 <img src=".github/readme/bot.png" alt="Creación de una tarea paso a paso en el bot de Telegram" width="420">
 
